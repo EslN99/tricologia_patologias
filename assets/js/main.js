@@ -202,6 +202,7 @@
 
   /* depoimentos automáticos, pausam com mouse, toque ou foco */
   var dep=doc.getElementById('trk-dep'),paused=false,resume;
+  if(!dep)return;
   function pause(){paused=true;clearTimeout(resume);}
   function later(){clearTimeout(resume);resume=setTimeout(function(){paused=false;},6000);}
   dep.addEventListener('mouseenter',pause);
