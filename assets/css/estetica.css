@@ -57,3 +57,9 @@
 .tcard.x .tcard-top{padding:16px 24px 22px;gap:12px}
 .tcard.x .tcard-top .num{top:-46px !important;right:20px !important;font-size:64px !important;color:var(--cream) !important;-webkit-text-stroke:0 !important;text-shadow:0 2px 12px rgba(58,39,26,.35) !important}
 .tcard.x h3{font-size:27px}
+
+/* Indicações (revisão) */
+.dd-t{margin:0;font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.05;color:var(--brown);position:relative}
+.dd-p{margin:0;font-size:15px;color:var(--muted);font-weight:300;line-height:1.5;position:relative}
+.dd-how{margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.x-benefit{margin:0 !important;padding-left:14px;border-left:2px solid var(--sand);font-family:var(--serif) !important;font-style:italic;font-size:21px !important;line-height:1.15;color:var(--brown) !important}
