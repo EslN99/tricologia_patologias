@@ -114,3 +114,12 @@
 .pain .sn{flex:0 0 48px;height:48px}
 .pain .sn.ico svg{width:24px;height:24px}
 @media (min-width:1100px){.pain .signs li div strong{font-size:20px}.pain .signs li div span{font-size:17px}}
+
+/* Títulos maiores para leitura (Cormorant tem olho pequeno) */
+.h1,.h2{line-height:1.08}
+.h1{font-size:48px}
+.h2{font-size:40px}
+.amb .h2{font-size:42px}
+@media (min-width:768px){.h1{font-size:62px}.h2{font-size:50px}}
+@media (min-width:1100px){.h1{font-size:78px}.h2{font-size:60px}.split .h2{font-size:54px}.amb .h2{font-size:62px}}
+@media (max-width:374px){.h1{font-size:42px}.h2{font-size:36px}}
