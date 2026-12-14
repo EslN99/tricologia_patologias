@@ -25,7 +25,7 @@
   doc.querySelectorAll('.tcard.x').forEach(function(card){
     card.addEventListener('click',function(){
       var tr=card.closest('.track');if(tr&&tr.classList.contains('drag'))return;
-      open(card);
+      card.classList.add('on');open(card);
     });
     card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(card);}});
   });

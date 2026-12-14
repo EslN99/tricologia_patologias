@@ -146,3 +146,21 @@ p,.signs li div span,.lead{text-wrap:pretty}
 #trk-tec .xcta-in::before{width:140px;height:140px;right:-50px;top:-50px}
 #trk-tec .xcta-in::after{display:none}
 }
+
+/* Fundos sutis com foto */
+.has-bg{position:relative;isolation:isolate;overflow:hidden}
+.sec-bg{position:absolute;inset:0;z-index:-1;background-size:cover;background-position:center;opacity:.13;mix-blend-mode:multiply;pointer-events:none;
+-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0%,#000 30%,#000 70%,transparent 100%)}
+.sec-bg-tec{left:auto;width:62%;background-position:30% center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%),linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 45%);opacity:.16}
+.sec-bg-jor{right:auto;width:55%;-webkit-mask-image:linear-gradient(270deg,transparent,#000 50%);mask-image:linear-gradient(270deg,transparent,#000 50%);opacity:.12}
+.sec-bg-faq{opacity:.08}
+.sec-bg-fcta{opacity:.14;background-position:center 30%}
+@media (max-width:767px){
+.sec-bg-tec,.sec-bg-jor{width:100%;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 55%);mask-image:linear-gradient(180deg,#000 0%,transparent 55%);opacity:.14}
+.sec-bg-tec{background-position:center top}
+}
+
+/* Cards P&B: cor ao passar o mouse ou tocar */
+.tcard.x .tframe img{filter:grayscale(1)}
+@media (hover:hover) and (pointer:fine){.tcard.x:hover .tframe img{filter:grayscale(0)}}
+.tcard.x.on .tframe img,.tcard.x:focus-visible .tframe img{filter:grayscale(0) !important}
