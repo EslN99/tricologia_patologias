@@ -105,3 +105,4 @@
 }
 .pop-wa{position:sticky;bottom:16px;box-shadow:0 0 0 6px var(--cream)}
 @media (max-width:767px){.pop-media .tframe{aspect-ratio:16/9}.pop-body h3{font-size:28px}}
+.sn.ico svg{width:21px;height:21px;display:block}
