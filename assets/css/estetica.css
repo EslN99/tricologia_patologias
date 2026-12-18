@@ -164,3 +164,27 @@ p,.signs li div span,.lead{text-wrap:pretty}
 .tcard.x .tframe img{filter:grayscale(1)}
 @media (hover:hover) and (pointer:fine){.tcard.x:hover .tframe img{filter:grayscale(0)}}
 .tcard.x.on .tframe img,.tcard.x:focus-visible .tframe img{filter:grayscale(0) !important}
+
+/* Regiões (corporal) */
+.reg{background:var(--cream)}
+.rgrid{display:grid;gap:14px}
+.rcard{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 24px;border:1px solid var(--line);border-radius:20px;background:var(--sand50);overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s}
+.rcard::before{content:"";position:absolute;right:-60px;top:-60px;width:170px;height:170px;border-radius:50%;border:1px solid var(--sand100)}
+.rcard:hover{transform:translateY(-5px);border-color:var(--sand);box-shadow:0 24px 40px -26px rgba(74,50,34,.45)}
+.rcard-h{display:flex;align-items:center;gap:14px;position:relative}
+.rico{flex:0 0 52px;height:52px;border-radius:50%;border:1px solid var(--sand);display:flex;align-items:center;justify-content:center;color:var(--caramel);transition:background .35s,color .35s}
+.rico svg{width:26px;height:26px}
+.rcard:hover .rico{background:var(--caramel);color:#fff}
+.rcard h3{margin:0;font-family:var(--serif);font-weight:500;font-size:32px;line-height:1;color:var(--brown)}
+.rcard>p{margin:0;font-size:16px;line-height:1.55;color:var(--muted);font-weight:300;position:relative}
+.rsub{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rsub li{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rsub b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--caramel);margin-bottom:3px}
+.rsub span{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--brown);line-height:1.15}
+.rcard-f{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.rcard-f .chips{margin-top:-6px}
+.rcard-f .link-arrow{align-self:flex-start}
+@media (min-width:600px){.rsub{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rcard.wide{grid-column:span 2}}
+@media (min-width:1100px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.rcard.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.6fr;column-gap:40px;align-items:start}
+.rcard.wide .rcard-h,.rcard.wide>p,.rcard.wide .rcard-f{grid-column:1}.rcard.wide .rsub{grid-column:2;grid-row:1/span 3;grid-template-columns:repeat(2,minmax(0,1fr))}.rcard.wide .rcard-f{margin-top:0}}
