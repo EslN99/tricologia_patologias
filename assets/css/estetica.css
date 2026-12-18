@@ -188,3 +188,6 @@ p,.signs li div span,.lead{text-wrap:pretty}
 @media (min-width:768px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rcard.wide{grid-column:span 2}}
 @media (min-width:1100px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.rcard.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.6fr;column-gap:40px;align-items:start}
 .rcard.wide .rcard-h,.rcard.wide>p,.rcard.wide .rcard-f{grid-column:1}.rcard.wide .rsub{grid-column:2;grid-row:1/span 3;grid-template-columns:repeat(2,minmax(0,1fr))}.rcard.wide .rcard-f{margin-top:0}}
+.rico{position:relative;overflow:hidden;flex:0 0 72px;height:72px}
+.rico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rcard:hover .rico img{filter:grayscale(0);transform:scale(1.06)}
