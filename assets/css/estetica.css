@@ -193,3 +193,6 @@ p,.signs li div span,.lead{text-wrap:pretty}
 .rcard:hover .rico img{filter:grayscale(0);transform:scale(1.06)}
 .sec-bg-reg{left:auto;width:55%;opacity:.1;background-position:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 50%);mask-image:linear-gradient(90deg,transparent,#000 50%)}
 @media (max-width:767px){.sec-bg-reg{width:100%;-webkit-mask-image:linear-gradient(180deg,#000,transparent 40%);mask-image:linear-gradient(180deg,#000,transparent 40%)}}
+.rico{flex:0 0 92px;height:92px}
+@media (min-width:1100px){.rico{flex:0 0 100px;height:100px}}
+.rcard-h{gap:18px}
